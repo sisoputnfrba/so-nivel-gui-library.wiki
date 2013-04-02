@@ -21,4 +21,4 @@ Antes de cerrar el proceso, para liberar los recursos se debe invocar a:
 
 # Manejo de errores
 
-Todas las funciones devuelven 0 si hubo éxito o un valor distinto de 0 si ocurrió un error. También se imprimirá una breve descripción del error en la salida estándar de error (stderr). Una manera sencilla de redireccionar los posibles errores a un archivo es ejecutar el binario de la siguiente forma: **./nivel 2>error.log **
+Todas las funciones devuelven 0 si hubo éxito o un valor distinto de 0 si ocurrió un error. También se imprimirá una breve descripción del error en la salida estándar de error (stderr). Una manera sencilla de redireccionar los posibles errores a un archivo es ejecutar el binario de la siguiente forma: *./nivel 2>error.log *
