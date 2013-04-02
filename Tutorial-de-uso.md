@@ -1,8 +1,9 @@
+
 # Uso básico
 
 Al principio del programa invocar la función:
 
-int nivel_gui_inicializar(void);
+`int nivel_gui_inicializar(void);`
 
 Dado que la biblioteca utiliza toda la pantalla, los límites del mapa los podrá conocer mediante la función:
 
