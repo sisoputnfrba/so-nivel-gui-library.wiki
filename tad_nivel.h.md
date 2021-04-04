@@ -43,7 +43,7 @@ int caja_agregar_recurso(NIVEL* nivel, char id);
 
 ## Movimiento de items
 
-- Se puede modificar la posición de los ítems ya sea en valor absoluto o relativo respecto a su posición actual utilizando:
+Se puede modificar la posición de los ítems ya sea en valor absoluto o relativo respecto a su posición actual utilizando:
 
 ```c
 int item_mover(NIVEL* nivel, char id, int x, int y);
@@ -52,7 +52,7 @@ int item_desplazar(NIVEL* nivel, char id, int offset_x, int offset_y);
 
 ## Choques entre items
 
-- Se puede verificar si dos ítems se encuentran en la misma posición mediante:
+Se puede verificar si dos ítems se encuentran en la misma posición mediante:
 
 ```c
 bool items_chocan(NIVEL* nivel, char id1, char id2);
@@ -60,7 +60,7 @@ bool items_chocan(NIVEL* nivel, char id1, char id2);
 
 ## Eliminación de items
 
-- Cualquier item del nivel se puede borrar del mismo mediante:
+Cualquier item del nivel se puede borrar del mismo mediante:
 
 ```c
 int item_borrar(NIVEL* nivel, char id);
@@ -69,7 +69,7 @@ Aclaración: No hace falta invocar esta función antes de `nivel_destruir`, ya q
 
 ## Finalización
 
-- Para la liberar los recursos utilizados por la estructura nivel (y sus items, en caso de tenerlos) se debe invocar a:
+Para la liberar los recursos utilizados por la estructura nivel (y sus items, en caso de tenerlos) se debe invocar a:
 
 ```c
 void nivel_destruir(NIVEL* nivel);
