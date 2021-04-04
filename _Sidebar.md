@@ -1,0 +1,21 @@
+# Tabla de contenidos
+
+- nivel-gui.h
+  - Uso básico
+    - Inicialización
+    - Obtención del tamaño del mapa
+    - Actualización de la pantalla
+    - Finalización
+  - Manejo de errores
+- tad_nivel.h
+  - Uso básico
+    - Inicialización
+    - Manejo de ítems
+      - Personaje
+      - Enemigo
+      - Caja
+      - Movimiento de items
+      - Choques entre items
+      - Eliminación de items
+    - Finalización
+  - Manejo de errores
