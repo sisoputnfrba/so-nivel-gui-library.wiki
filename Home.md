@@ -1,9 +1,21 @@
+# Tabla de contenidos
 
-# Biblioteca gráfica para el proceso Nivel
-
-Este repositorio contiene dos carpetas:
-
-* nivel-gui: contiene el código fuente de la library
-* nivel-gui-test: contiene el código fuente de un programa de ejemplo que hace uso de la library
-
-Existe también un breve tutorial [aquí](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h)
+- [nivel-gui.h](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h)
+  - Uso básico
+    - Inicialización
+    - Obtención del tamaño del mapa
+    - Actualización de la pantalla
+    - Finalización
+  - Manejo de errores
+- [tad_nivel.h](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h)
+  - Uso básico
+    - Inicialización
+    - Manejo de ítems
+      - Personaje
+      - Enemigo
+      - Caja
+      - Movimiento de items
+      - Choques entre items
+      - Eliminación de items
+    - Finalización
+  - Manejo de errores
