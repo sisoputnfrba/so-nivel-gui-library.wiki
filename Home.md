@@ -1,21 +1,21 @@
 # Tabla de contenidos
 
 - [nivel-gui.h](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h)
-  - Uso básico
-    - Inicialización
-    - Obtención del tamaño del mapa
-    - Actualización de la pantalla
-    - Finalización
-  - Manejo de errores
+  - [Uso básico](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#uso-básico)
+    - [Inicialización](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#inicialización)
+    - [Obtención del tamaño del mapa](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#obtención-del-tamaño-del-mapa)
+    - [Actualización de la pantalla](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#actualización-de-la-pantalla)
+    - [Finalización](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#finalización)
+  - [Manejo de errores](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/nivel-gui.h#manejo-de-errores)
 - [tad_nivel.h](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h)
-  - Uso básico
-    - Inicialización
-    - Manejo de ítems
-      - Personaje
-      - Enemigo
-      - Caja
-      - Movimiento de items
-      - Choques entre items
-      - Eliminación de items
-    - Finalización
-  - Manejo de errores
+  - [Uso básico](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h)
+    - [Inicialización](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#inicialización)
+    - [Manejo de ítems](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#manejo-de-ítems)
+      - [Personaje](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#personaje)
+      - [Enemigo](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#enemigo)
+      - [Caja](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#caja)
+      - [Movimiento de items](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#movimiento-de-items)
+      - [Choques entre items](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#choques-entre-items)
+      - [Eliminación de items](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#eliminación-de-items)
+    - [Finalización](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#finalización)
+  - [Manejo de errores](https://github.com/sisoputnfrba/so-nivel-gui-library/wiki/tad_nivel.h#manejo-de-errores)
